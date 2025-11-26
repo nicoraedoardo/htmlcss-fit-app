@@ -34,6 +34,7 @@ body {
 /* Stats Cards */
 .stats-container {
 	padding: 20px;
+
 }
 
 .stats-grid {
@@ -44,6 +45,10 @@ body {
 	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 	text-align: center;
 }
+
+
+
+p { font-size: 25px; }
 
 .stat-number {
 	font-size: 2.5rem;
@@ -72,6 +77,11 @@ body {
 	border-radius: 12px;
 	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 	position: relative;
+}
+
+.workout-plan:nth-child(3) {
+  border-left: 5px solid orange;
+  background-color: #fff8d6;
 }
 
 .workout-plan h3 {
@@ -129,6 +139,18 @@ body {
 	border-left: 4px solid #bdc3c7;
 }
 
+.exercise-item:first-child,
+.exercise-item:last-child {
+  border-left: 5px solid #22c55e;   
+  background-color: #e8fbe8;       
+}
+
+.exercise-item:nth-child(even)::before {
+  content: "⚡ ";
+  font-size: 1.1em;
+  margin-right: 4px;
+}
+
 .exercise-name {
 	font-weight: bold;
 	color: #2c3e50;
@@ -179,6 +201,12 @@ body {
 	cursor: pointer;
 	width: 100%;
 	margin-top: 15px;
+}
+
+.save-btn:hover {
+  transform: translateY(2px);                      /* sollevamento */
+  background-color: #2563eb;                        /* colore sfondo hover */
+  box-shadow: 0 6px 12px rgba(59,130,246,0.6);     /* ombra blu */
 }
 
 /* Progress Bar */
@@ -259,7 +287,46 @@ body {
 	font-style: italic;
 }
 
+.quote-box::before {
+	content: "“";
+	text-align: center;
+}
+
 /* Spacer per la navigation fissa */
 .bottom-spacer {
 	height: 80px;
+}
+
+
+input,
+select {
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59,130,246,0.6);
+}
+
+.stats-grid:nth-child(3) {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+   
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.stats-grid:nth-child(3) .stat-number, 
+.stats-grid:nth-child(3) .stat-label {
+	 color: white;
+}
+
+.stats-grid:hover {
+	 transform: translateY(-5px);
+	 box-shadow: 0px 0px 1px 2px #666
 }
